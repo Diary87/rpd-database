@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RPD DATABASE</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="noise"></div>
+
+<div class="login-screen">
+
+    <div class="login-box">
+
+        <h1>
+            ROCKPORT POLICE DATABASE
+        </h1>
+
+        <p>
+            RESTRICTED ACCESS
+        </p>
+
+        <input
+        type="text"
+        id="username"
+        placeholder="USERNAME">
+
+        <input
+        type="password"
+        id="password"
+        placeholder="PASSWORD">
+
+        <button onclick="login()">
+            ACCESS SYSTEM
+        </button>
+
+        <div id="message"></div>
+
+    </div>
+
+</div>
+
+<script src="js/login.js"></script>
+
+
+<!-- LOADING SCREEN -->
+
+<div class="loading-screen" id="loadingScreen">
+
+    <div class="loading-box">
+
+        <div class="loading-title">
+            ACCESSING RPD DATABASE
+        </div>
+
+        <div class="loading-text" id="loadingText">
+            CONNECTING...
+        </div>
+
+        <div class="loading-bar">
+
+            <div class="loading-progress" id="loadingProgress"></div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

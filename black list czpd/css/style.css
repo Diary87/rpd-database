@@ -1,0 +1,344 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#000;
+    overflow:hidden;
+    font-family:'Orbitron',sans-serif;
+    color:white;
+}
+
+/* БЕТОН */
+
+body::before{
+    content:"";
+
+    position:fixed;
+    inset:0;
+
+    background:
+    linear-gradient(rgba(0,0,0,.82),rgba(0,0,0,.92)),
+    url("../images/concrete.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    filter:
+    grayscale(1)
+    contrast(1.2)
+    brightness(.45);
+
+    z-index:-2;
+}
+
+/* ШУМ */
+
+.noise{
+    position:fixed;
+    inset:0;
+
+    background:
+    repeating-linear-gradient(
+        0deg,
+        rgba(255,255,255,.02) 0px,
+        rgba(255,255,255,.02) 1px,
+        transparent 2px,
+        transparent 4px
+    );
+
+    pointer-events:none;
+}
+
+/* LOGIN */
+
+.login-box{
+    width:420px;
+
+    position:absolute;
+
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    background:rgba(0,0,0,.65);
+
+    border:1px solid #7cff00;
+
+    padding:40px;
+
+    box-shadow:0 0 25px rgba(124,255,0,.2);
+}
+
+.login-box h1{
+    color:#7cff00;
+
+    font-size:28px;
+
+    margin-bottom:10px;
+}
+
+.login-box p{
+    color:#666;
+
+    margin-bottom:30px;
+}
+
+.login-box input{
+    width:100%;
+
+    margin-bottom:15px;
+
+    padding:14px;
+
+    background:#050505;
+
+    border:1px solid #222;
+
+    color:#7cff00;
+
+    font-family:'Orbitron',sans-serif;
+}
+
+.login-box button{
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    background:#7cff00;
+
+    color:black;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.2s;
+}
+
+.login-box button:hover{
+    opacity:.8;
+}
+
+.hint{
+    margin-top:20px;
+
+    color:#555;
+
+    font-size:12px;
+}
+
+
+
+/* RANKINGS */
+
+.ranking-box{
+    width:1200px;
+
+    position:absolute;
+
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%,-50%);
+}
+
+.ranking-header{
+    display:grid;
+    grid-template-columns:1fr 1fr 120px;
+
+    background:#7cff00;
+
+    color:black;
+
+    padding:18px;
+
+    font-weight:700;
+}
+
+.row{
+    display:grid;
+    grid-template-columns:1fr 1fr 120px;
+
+    padding:18px;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-bottom:1px solid rgba(124,255,0,.1);
+
+    transition:.15s;
+}
+
+.row:hover{
+    background:rgba(124,255,0,.15);
+}
+
+.active{
+    background:rgba(124,255,0,.08);
+}
+
+
+
+
+
+
+
+
+
+
+/* LOADING SCREEN */
+
+.loading-screen{
+    position:fixed;
+    inset:0;
+
+    background:black;
+
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+
+    z-index:999;
+}
+
+.loading-box{
+    width:500px;
+}
+
+.loading-title{
+    color:#7cff00;
+
+    font-size:32px;
+
+    margin-bottom:30px;
+
+    text-align:center;
+}
+
+.loading-text{
+    color:white;
+
+    margin-bottom:20px;
+
+    letter-spacing:2px;
+}
+
+.loading-bar{
+    width:100%;
+    height:20px;
+
+    border:1px solid #7cff00;
+
+    overflow:hidden;
+}
+
+.loading-progress{
+    width:0%;
+
+    height:100%;
+
+    background:#7cff00;
+
+    transition:.2s;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* CASE FILE */
+
+.case-file{
+    width:100%;
+    min-height:100vh;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+
+    gap:60px;
+
+    padding:60px;
+
+    align-items:center;
+}
+
+.driver-car{
+    width:100%;
+    height:700px;
+
+    object-fit:cover;
+
+    border:2px solid rgba(255,255,255,.08);
+
+    filter:
+    brightness(.8)
+    contrast(1.05);
+}
+
+.case-number{
+    color:#7cff00;
+
+    margin-bottom:20px;
+}
+
+.right h1{
+    font-size:90px;
+
+    color:white;
+
+    margin-bottom:10px;
+}
+
+.right h2{
+    color:#999;
+
+    margin-bottom:30px;
+}
+
+.right p{
+    color:#888;
+
+    line-height:2;
+
+    max-width:600px;
+}
+
+.stats{
+    margin-top:30px;
+
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+
+    color:white;
+}
+
+.right a{
+    display:inline-block;
+
+    margin-top:40px;
+
+    color:#7cff00;
+
+    text-decoration:none;
+}
